@@ -21,8 +21,8 @@ set -euo pipefail
 # --- Pinned release ----------------------------------------------------------
 # Update both lines together. Pick the current LTS from https://nodejs.org/dist/
 # and copy the .pkg line from https://nodejs.org/dist/<ver>/SHASUMS256.txt
-NODE_VERSION="v24.21.0"
-NODE_SHA256="9831a74b04c270a429bd5a240e37712c4fe229b02b032e18ff2e0702c17c20fd"
+NODE_VERSION="v26.13.1"
+NODE_SHA256="39a029bc6548532c96eb7af1e2904d73d7fc368f699f3339a4c403546317af4e"
 # ------------------------------------------------------------------------------
 
 PKG_URL="https://nodejs.org/dist/${NODE_VERSION}/node-${NODE_VERSION}.pkg"
