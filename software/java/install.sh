@@ -36,10 +36,10 @@ set -euo pipefail
 # --- Pinned release ----------------------------------------------------------
 # Eclipse Temurin JRE, LTS major. Bump via the temurin job in bump-pins.yml.
 TEMURIN_MAJOR="21"
-TEMURIN_VERSION="21.0.13"
-TEMURIN_BUILD="9"
-TEMURIN_SHA256_ARM64="d7e0464f8e9e601fbcfaa9b40507271cacfcd04f5296b462339d74b7780b80d7"
-TEMURIN_SHA256_X64="a10496154d8684e55298ea8e70a31dce14d6505d659edc8124dfd519ca96f377"
+TEMURIN_VERSION="21.0.13.1"
+TEMURIN_BUILD="2"
+TEMURIN_SHA256_ARM64="417e314542ca86b7d2241772b1e6e475c2dee8a59d7dae51ab860abd55be3e12"
+TEMURIN_SHA256_X64="b93c527e856ceb96e8ce783605e19ec3da8730903b4a66d5f2e547b7fa5dd224"
 # ------------------------------------------------------------------------------
 
 TIMESTAMP=$(date +%Y%m%d-%H%M%S)
